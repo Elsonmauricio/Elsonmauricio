@@ -63,7 +63,7 @@ Currently open to remote opportunities in **Europe and the UK**, particularly in
 
 ### 📜 Certifications
 
-- Certificação Profissional Scrum Foundation (SFPC)
+- Scrum Foundation Professional Certificate (SFPC)
 - Introduction to Cybersecurity
 - AWS Educate — Getting Started with Storage / Serverless / Databases
 
